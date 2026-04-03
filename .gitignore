@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Build output
+/.next/
+/out/
+/build
+
+# Environment
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Data files (exclude live data, keep sample)
+data/leads.json
+data/contacts.json
+data/outreach.json
+
+# Misc
+.DS_Store
+*.pem
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts

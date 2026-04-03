@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --brand-primary: #003087;
+  --brand-accent: #0ea5e9;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+
+/* Smooth scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Table hover */
+tr.lead-row:hover {
+  background-color: #f8fafc;
+}
+
+/* Status badge animations */
+.badge-new {
+  @apply bg-blue-100 text-blue-800;
+}
+.badge-reviewed {
+  @apply bg-yellow-100 text-yellow-800;
+}
+.badge-contacted {
+  @apply bg-purple-100 text-purple-800;
+}
+.badge-responded {
+  @apply bg-orange-100 text-orange-800;
+}
+.badge-converted {
+  @apply bg-green-100 text-green-800;
+}
+.badge-not_applicable {
+  @apply bg-gray-100 text-gray-500;
+}
